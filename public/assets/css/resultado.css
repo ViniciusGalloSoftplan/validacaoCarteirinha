@@ -1,0 +1,67 @@
+/* Estilos específicos para a página de resultado de validação */
+
+/* Estilos para a foto de perfil na página de resultados */
+.resultado-page .profile-photo-container {
+    margin-bottom: 1.5rem;
+    border: 3px solid #f8f9fa;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resultado-page .profile-photo-container:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos para os campos de informação */
+.info-field {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+}
+
+.field-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9ecef;
+    border-radius: 0.375rem;
+    margin-right: 1rem;
+    color: #6c757d;
+    flex-shrink: 0;
+}
+
+.field-content {
+    flex: 1;
+}
+
+.field-label {
+    font-size: 0.75rem;
+    color: #6c757d;
+    margin-bottom: 0.25rem;
+    display: block;
+    font-weight: 500;
+}
+
+.field-value {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: #212529;
+    word-break: break-word;
+}
+
+/* Ajustes para telas pequenas */
+@media (max-width: 576px) {
+    .card-body {
+        padding: 0.75rem !important;
+    }
+    
+    .row.g-3 > [class^="col-"] {
+        padding-right: 0.25rem !important;
+        padding-left: 0.25rem !important;
+    }
+}

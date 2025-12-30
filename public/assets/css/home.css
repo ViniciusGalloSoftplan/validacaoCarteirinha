@@ -1,0 +1,108 @@
+/* Estilos para a página inicial */
+
+/* Layout principal */
+.home-container {
+    min-height: 100vh;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+}
+
+/* Estilos para o cabeçalho */
+.logo-header {
+    height: 80px;
+    width: auto;
+}
+
+/* Cabeçalho */
+.page-header {
+    margin-bottom: 2.5rem;
+}
+
+.page-header h1 {
+    color: #0D6DFA;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.page-header .lead {
+    color: #0D6DFA;
+    opacity: 0.9;
+}
+
+/* Card do formulário */
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+.card-body {
+    padding: 2.5rem;
+}
+
+/* Ícone circular */
+.icon-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+}
+
+/* Formulário */
+.form-select, 
+.form-control {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #dee2e6;
+    transition: all 0.2s;
+}
+
+.form-select:focus, 
+.form-control:focus {
+    border-color: #0D6DFA;
+    box-shadow: 0 0 0 0.25rem rgba(13, 109, 250, 0.25);
+}
+
+/* Botão de validação */
+.btn-validar {
+    background: linear-gradient(135deg, #0D6DFA 0%, #0a58ca 100%);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-validar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(13, 109, 250, 0.2);
+}
+
+/* Rodapé */
+.footer {
+    background-color: #0D6DFA;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    color: white;
+    font-size: 0.875rem;
+}
+
+/* Responsividade */
+@media (max-width: 767.98px) {
+    .card-body {
+        padding: 1.5rem;
+    }
+    
+    .page-header h1 {
+        font-size: 1.75rem;
+    }
+    
+    .icon-circle {
+        width: 56px;
+        height: 56px;
+        font-size: 1.5rem;
+    }
+}

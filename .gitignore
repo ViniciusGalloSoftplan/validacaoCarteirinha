@@ -1,0 +1,42 @@
+# --- Dependências ---
+/vendor/
+/node_modules/
+
+# --- Ambiente / Config local ---
+.env
+.env.*
+!.env.example
+
+# --- Logs ---
+/logs/*
+!/logs/.gitkeep
+*.log
+
+# --- Cache & temporários ---
+/cache/*
+!/cache/.gitkeep
+/tmp/*
+!/tmp/.gitkeep
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.sublime-*
+
+# --- Sistema operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Ferramentas PHP ---
+.phpunit.result.cache
+/phpunit.xml
+/.php-cs-fixer.cache
+/coverage/
+
+# --- Outras pastas de build ---
+/build/
+
+# --- Arquivos diversos ---
+*.sql
+*.sqlite
+composer.phar

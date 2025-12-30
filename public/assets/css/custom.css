@@ -1,0 +1,439 @@
+/* Estilos personalizados para o sistema de validação de carteirinhas */
+
+/* Cores personalizadas */
+:root {
+    --gradient-primary: linear-gradient(135deg, #124072 0%, #197F4E 100%);
+    --header-bg: #124072;
+    --primary-color: #124072;
+    --primary-hover: #0f3660;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --info-color: #0dcaf0;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --purple-color: #6f42c1;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --border-radius: 0.5rem;
+    --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos gerais */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+/* Foto de Perfil */
+.profile-photo-container {
+    width: 120px;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    border: 3px solid #fff;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+    margin: 0 auto 1rem;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Campos de informação */
+.info-field {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.info-field:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.field-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: 50%;
+    margin-right: 0.75rem;
+    color: var(--primary-color);
+    flex-shrink: 0;
+    font-size: 0.9rem;
+}
+
+.field-content {
+    flex: 1;
+    min-width: 0; /* Permite que o texto quebre corretamente */
+}
+
+.field-label {
+    font-size: 0.75rem;
+    color: #6c757d;
+    display: block;
+    margin-bottom: 0.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.field-value {
+    font-weight: 500;
+    color: #2c3e50;
+    word-break: break-word; /* Quebra palavras longas */
+    font-size: 0.95rem;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* Ajustes para badges de status */
+.badge {
+    font-weight: 500;
+    padding: 0.4em 0.8em;
+    border-radius: 0.25rem;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.4;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    font-size: 0.9rem;
+    word-break: break-word;
+    
+    /* Estilo para os ícones dentro dos badges */
+    .fas, .far {
+        font-size: 0.9em;
+        flex-shrink: 0;
+    }
+    font-size: 0.75rem;
+    text-transform: none;
+    letter-spacing: normal;
+    line-height: 1.5;
+}
+
+/* Cabeçalho da página */
+.page-header {
+    background: #124072 !important;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    margin: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Cores de texto */
+.text-primary,
+.text-primary:hover,
+.text-primary:focus {
+    color: #124072 !important;
+}
+
+/* Cabeçalho do card */
+.card-header {
+    background-color: #124072 !important;
+    color: white !important;
+    padding: 1rem 1.5rem;
+    border: none;
+}
+
+/* Ícones */
+.fas.text-primary,
+.fa-id-card,
+.fa-hashtag,
+.fa-key,
+.fa-info-circle {
+    color: #124072 !important;
+}
+
+/* Labels */
+.form-label.text-primary,
+.form-label i {
+    color: #124072 !important;
+}
+
+.page-header h1 {
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0;
+}
+
+/* Container principal */
+.container.py-2 {
+    width: 100%;
+    max-width: 1200px;
+    padding: 2rem 1rem;
+    margin: 0 auto;
+}
+
+/* Linha do grid */
+.row.justify-content-center {
+    margin: 0;
+    width: 100%;
+    justify-content: center;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    width: 100%;
+    max-width: 500px; /* Largura máxima reduzida */
+    margin: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background-color: #124072 !important;
+    color: white !important;
+    border: none;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    margin: 0;
+}
+
+/* Botões */
+.btn {
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.875rem;
+}
+
+.btn-lg {
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #124072 0%, #0f3660 100%);
+    border: none;
+    color: white;
+}
+
+/* Estilo para o badge roxo */
+.bg-purple {
+    background-color: var(--purple-color) !important;
+}
+
+/* Efeito hover para o badge roxo */
+.bg-purple:hover {
+    background-color: #5a32a3 !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(18, 64, 114, 0.3);
+    background: linear-gradient(135deg, #0f3660 0%, #0c2a4d 100%);
+    color: white;
+}
+
+/* Formulários */
+.form-control, .form-select {
+    padding: 0.75rem 1rem;
+    border-radius: var(--border-radius);
+    border: 1px solid #dee2e6;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    font-size: 1rem !important;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #495057;
+}
+
+/* Alertas */
+.alert {
+    border-radius: var(--border-radius);
+    border: none;
+    padding: 1rem 1.25rem;
+}
+
+.alert-info {
+    background-color: #e7f5ff;
+    color: #0a58ca;
+}
+
+/* Ícones */
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    background-color: rgba(13, 110, 253, 0.1);
+    color: var(--primary-color);
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 0.75rem 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+/* Footer */
+footer {
+    background: #124072;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 0.875rem;
+    margin-top: auto;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1.25rem;
+    }
+    
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Página de resultado */
+.resultado-card {
+    border-left: 4px solid var(--success-color);
+}
+
+.resultado-card.invalido {
+    border-left-color: var(--danger-color);
+}
+
+/* Página de loader */
+.loader-container {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Estilo para o ícone de borboleta */
+.badge.bg-purple img {
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+    display: inline-block;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+}
+
+/* Estilos para visualização de PDF */
+#pdf-viewer {
+    background: #f8f9fa;
+    overflow: hidden;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+#pdf-viewer canvas {
+    width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos para impressão */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        background: white;
+        color: #000;
+    }
+    
+    .btn, .navbar, footer {
+        display: none !important;
+    }
+    
+    .resultado-card {
+        border: 1px solid #dee2e6 !important;
+    }
+}

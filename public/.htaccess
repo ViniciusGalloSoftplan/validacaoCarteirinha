@@ -1,0 +1,36 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Define a base correta para o XAMPP
+    RewriteBase /validacaoCarteirinha/public/
+    
+    # Redireciona para o index.php se o arquivo ou diretório não existir
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [QSA,L]
+    
+    # Força o uso de HTTPS (opcional, descomente se necessário)
+    # RewriteCond %{HTTPS} off
+    # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Define o tipo MIME para arquivos PDF
+<IfModule mod_mime.c>
+    AddType application/pdf .pdf
+</IfModule>
+
+# Configurações de cache para melhor desempenho
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType image/* "access plus 1 month"
+</IfModule>
+
+# Desativa a listagem de diretórios
+Options -Indexes
+
+# Protege contra acesso a arquivos ocultos
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
